@@ -1,0 +1,1907 @@
+[
+  {
+    "image": "book_03_page_111.jpg",
+    "lines": [
+      {
+        "line_id": 0,
+        "baseline": [
+          [
+            150,
+            180
+          ],
+          [
+            1200,
+            180
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            150
+          ],
+          [
+            1200,
+            150
+          ],
+          [
+            1200,
+            210
+          ],
+          [
+            150,
+            210
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          150,
+          1200,
+          210
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 1,
+        "baseline": [
+          [
+            150,
+            280
+          ],
+          [
+            1200,
+            280
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            250
+          ],
+          [
+            1200,
+            250
+          ],
+          [
+            1200,
+            310
+          ],
+          [
+            150,
+            310
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          250,
+          1200,
+          310
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 2,
+        "baseline": [
+          [
+            150,
+            380
+          ],
+          [
+            1200,
+            380
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            350
+          ],
+          [
+            1200,
+            350
+          ],
+          [
+            1200,
+            410
+          ],
+          [
+            150,
+            410
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          350,
+          1200,
+          410
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 3,
+        "baseline": [
+          [
+            150,
+            480
+          ],
+          [
+            1200,
+            480
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            450
+          ],
+          [
+            1200,
+            450
+          ],
+          [
+            1200,
+            510
+          ],
+          [
+            150,
+            510
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          450,
+          1200,
+          510
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 4,
+        "baseline": [
+          [
+            150,
+            580
+          ],
+          [
+            1200,
+            580
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            550
+          ],
+          [
+            1200,
+            550
+          ],
+          [
+            1200,
+            610
+          ],
+          [
+            150,
+            610
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          550,
+          1200,
+          610
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 5,
+        "baseline": [
+          [
+            150,
+            680
+          ],
+          [
+            1200,
+            680
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            650
+          ],
+          [
+            1200,
+            650
+          ],
+          [
+            1200,
+            710
+          ],
+          [
+            150,
+            710
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          650,
+          1200,
+          710
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 6,
+        "baseline": [
+          [
+            150,
+            780
+          ],
+          [
+            1200,
+            780
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            750
+          ],
+          [
+            1200,
+            750
+          ],
+          [
+            1200,
+            810
+          ],
+          [
+            150,
+            810
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          750,
+          1200,
+          810
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 7,
+        "baseline": [
+          [
+            150,
+            880
+          ],
+          [
+            1200,
+            880
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            850
+          ],
+          [
+            1200,
+            850
+          ],
+          [
+            1200,
+            910
+          ],
+          [
+            150,
+            910
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          850,
+          1200,
+          910
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 8,
+        "baseline": [
+          [
+            150,
+            980
+          ],
+          [
+            1200,
+            980
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            950
+          ],
+          [
+            1200,
+            950
+          ],
+          [
+            1200,
+            1010
+          ],
+          [
+            150,
+            1010
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          950,
+          1200,
+          1010
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 9,
+        "baseline": [
+          [
+            150,
+            1080
+          ],
+          [
+            1200,
+            1080
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1050
+          ],
+          [
+            1200,
+            1050
+          ],
+          [
+            1200,
+            1110
+          ],
+          [
+            150,
+            1110
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1050,
+          1200,
+          1110
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 10,
+        "baseline": [
+          [
+            150,
+            1180
+          ],
+          [
+            1200,
+            1180
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1150
+          ],
+          [
+            1200,
+            1150
+          ],
+          [
+            1200,
+            1210
+          ],
+          [
+            150,
+            1210
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1150,
+          1200,
+          1210
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 11,
+        "baseline": [
+          [
+            150,
+            1280
+          ],
+          [
+            1200,
+            1280
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1250
+          ],
+          [
+            1200,
+            1250
+          ],
+          [
+            1200,
+            1310
+          ],
+          [
+            150,
+            1310
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1250,
+          1200,
+          1310
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 12,
+        "baseline": [
+          [
+            150,
+            1380
+          ],
+          [
+            1200,
+            1380
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1350
+          ],
+          [
+            1200,
+            1350
+          ],
+          [
+            1200,
+            1410
+          ],
+          [
+            150,
+            1410
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1350,
+          1200,
+          1410
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 13,
+        "baseline": [
+          [
+            150,
+            1480
+          ],
+          [
+            1200,
+            1480
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1450
+          ],
+          [
+            1200,
+            1450
+          ],
+          [
+            1200,
+            1510
+          ],
+          [
+            150,
+            1510
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1450,
+          1200,
+          1510
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 14,
+        "baseline": [
+          [
+            150,
+            1580
+          ],
+          [
+            1200,
+            1580
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1550
+          ],
+          [
+            1200,
+            1550
+          ],
+          [
+            1200,
+            1610
+          ],
+          [
+            150,
+            1610
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1550,
+          1200,
+          1610
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      }
+    ]
+  },
+  {
+    "image": "book_03_page_112.jpg",
+    "lines": [
+      {
+        "line_id": 0,
+        "baseline": [
+          [
+            150,
+            180
+          ],
+          [
+            1200,
+            180
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            150
+          ],
+          [
+            1200,
+            150
+          ],
+          [
+            1200,
+            210
+          ],
+          [
+            150,
+            210
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          150,
+          1200,
+          210
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 1,
+        "baseline": [
+          [
+            150,
+            280
+          ],
+          [
+            1200,
+            280
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            250
+          ],
+          [
+            1200,
+            250
+          ],
+          [
+            1200,
+            310
+          ],
+          [
+            150,
+            310
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          250,
+          1200,
+          310
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 2,
+        "baseline": [
+          [
+            150,
+            380
+          ],
+          [
+            1200,
+            380
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            350
+          ],
+          [
+            1200,
+            350
+          ],
+          [
+            1200,
+            410
+          ],
+          [
+            150,
+            410
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          350,
+          1200,
+          410
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 3,
+        "baseline": [
+          [
+            150,
+            480
+          ],
+          [
+            1200,
+            480
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            450
+          ],
+          [
+            1200,
+            450
+          ],
+          [
+            1200,
+            510
+          ],
+          [
+            150,
+            510
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          450,
+          1200,
+          510
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 4,
+        "baseline": [
+          [
+            150,
+            580
+          ],
+          [
+            1200,
+            580
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            550
+          ],
+          [
+            1200,
+            550
+          ],
+          [
+            1200,
+            610
+          ],
+          [
+            150,
+            610
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          550,
+          1200,
+          610
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 5,
+        "baseline": [
+          [
+            150,
+            680
+          ],
+          [
+            1200,
+            680
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            650
+          ],
+          [
+            1200,
+            650
+          ],
+          [
+            1200,
+            710
+          ],
+          [
+            150,
+            710
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          650,
+          1200,
+          710
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 6,
+        "baseline": [
+          [
+            150,
+            780
+          ],
+          [
+            1200,
+            780
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            750
+          ],
+          [
+            1200,
+            750
+          ],
+          [
+            1200,
+            810
+          ],
+          [
+            150,
+            810
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          750,
+          1200,
+          810
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 7,
+        "baseline": [
+          [
+            150,
+            880
+          ],
+          [
+            1200,
+            880
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            850
+          ],
+          [
+            1200,
+            850
+          ],
+          [
+            1200,
+            910
+          ],
+          [
+            150,
+            910
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          850,
+          1200,
+          910
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 8,
+        "baseline": [
+          [
+            150,
+            980
+          ],
+          [
+            1200,
+            980
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            950
+          ],
+          [
+            1200,
+            950
+          ],
+          [
+            1200,
+            1010
+          ],
+          [
+            150,
+            1010
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          950,
+          1200,
+          1010
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 9,
+        "baseline": [
+          [
+            150,
+            1080
+          ],
+          [
+            1200,
+            1080
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1050
+          ],
+          [
+            1200,
+            1050
+          ],
+          [
+            1200,
+            1110
+          ],
+          [
+            150,
+            1110
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1050,
+          1200,
+          1110
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 10,
+        "baseline": [
+          [
+            150,
+            1180
+          ],
+          [
+            1200,
+            1180
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1150
+          ],
+          [
+            1200,
+            1150
+          ],
+          [
+            1200,
+            1210
+          ],
+          [
+            150,
+            1210
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1150,
+          1200,
+          1210
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 11,
+        "baseline": [
+          [
+            150,
+            1280
+          ],
+          [
+            1200,
+            1280
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1250
+          ],
+          [
+            1200,
+            1250
+          ],
+          [
+            1200,
+            1310
+          ],
+          [
+            150,
+            1310
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1250,
+          1200,
+          1310
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 12,
+        "baseline": [
+          [
+            150,
+            1380
+          ],
+          [
+            1200,
+            1380
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1350
+          ],
+          [
+            1200,
+            1350
+          ],
+          [
+            1200,
+            1410
+          ],
+          [
+            150,
+            1410
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1350,
+          1200,
+          1410
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 13,
+        "baseline": [
+          [
+            150,
+            1480
+          ],
+          [
+            1200,
+            1480
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1450
+          ],
+          [
+            1200,
+            1450
+          ],
+          [
+            1200,
+            1510
+          ],
+          [
+            150,
+            1510
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1450,
+          1200,
+          1510
+        ],
+        "gt_line_idx": null,
+        "_deleted": false,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 14,
+        "baseline": [
+          [
+            150,
+            1580
+          ],
+          [
+            1200,
+            1580
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1550
+          ],
+          [
+            1200,
+            1550
+          ],
+          [
+            1200,
+            1610
+          ],
+          [
+            150,
+            1610
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1550,
+          1200,
+          1610
+        ],
+        "gt_line_idx": null,
+        "_deleted": false,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 15,
+        "baseline": [
+          [
+            342,
+            138
+          ],
+          [
+            998,
+            138
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            342,
+            107
+          ],
+          [
+            996,
+            107
+          ],
+          [
+            996,
+            158
+          ],
+          [
+            342,
+            158
+          ]
+        ],
+        "bbox_corrected": [
+          342,
+          107,
+          998,
+          168
+        ],
+        "gt_line_idx": null,
+        "_deleted": true,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 16,
+        "baseline": [
+          [
+            353,
+            145
+          ],
+          [
+            1001,
+            145
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            353,
+            113
+          ],
+          [
+            1001,
+            113
+          ],
+          [
+            1001,
+            177
+          ],
+          [
+            353,
+            177
+          ]
+        ],
+        "bbox_corrected": [
+          353,
+          113,
+          1001,
+          177
+        ],
+        "gt_line_idx": 0,
+        "_deleted": false,
+        "line_reviewed": true
+      },
+      {
+        "line_id": 17,
+        "baseline": [
+          [
+            362,
+            195
+          ],
+          [
+            990,
+            195
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            362,
+            172
+          ],
+          [
+            990,
+            172
+          ],
+          [
+            990,
+            217
+          ],
+          [
+            362,
+            217
+          ]
+        ],
+        "bbox_corrected": [
+          362,
+          172,
+          990,
+          217
+        ],
+        "gt_line_idx": 1,
+        "_deleted": false,
+        "line_reviewed": true
+      }
+    ]
+  },
+  {
+    "image": "book_03_page_113.jpg",
+    "lines": [
+      {
+        "line_id": 0,
+        "baseline": [
+          [
+            150,
+            180
+          ],
+          [
+            1200,
+            180
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            150
+          ],
+          [
+            1200,
+            150
+          ],
+          [
+            1200,
+            210
+          ],
+          [
+            150,
+            210
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          150,
+          1200,
+          210
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 1,
+        "baseline": [
+          [
+            150,
+            280
+          ],
+          [
+            1200,
+            280
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            250
+          ],
+          [
+            1200,
+            250
+          ],
+          [
+            1200,
+            310
+          ],
+          [
+            150,
+            310
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          250,
+          1200,
+          310
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 2,
+        "baseline": [
+          [
+            150,
+            380
+          ],
+          [
+            1200,
+            380
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            350
+          ],
+          [
+            1200,
+            350
+          ],
+          [
+            1200,
+            410
+          ],
+          [
+            150,
+            410
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          350,
+          1200,
+          410
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 3,
+        "baseline": [
+          [
+            150,
+            480
+          ],
+          [
+            1200,
+            480
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            450
+          ],
+          [
+            1200,
+            450
+          ],
+          [
+            1200,
+            510
+          ],
+          [
+            150,
+            510
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          450,
+          1200,
+          510
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 4,
+        "baseline": [
+          [
+            150,
+            580
+          ],
+          [
+            1200,
+            580
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            550
+          ],
+          [
+            1200,
+            550
+          ],
+          [
+            1200,
+            610
+          ],
+          [
+            150,
+            610
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          550,
+          1200,
+          610
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 5,
+        "baseline": [
+          [
+            150,
+            680
+          ],
+          [
+            1200,
+            680
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            650
+          ],
+          [
+            1200,
+            650
+          ],
+          [
+            1200,
+            710
+          ],
+          [
+            150,
+            710
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          650,
+          1200,
+          710
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 6,
+        "baseline": [
+          [
+            150,
+            780
+          ],
+          [
+            1200,
+            780
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            750
+          ],
+          [
+            1200,
+            750
+          ],
+          [
+            1200,
+            810
+          ],
+          [
+            150,
+            810
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          750,
+          1200,
+          810
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 7,
+        "baseline": [
+          [
+            150,
+            880
+          ],
+          [
+            1200,
+            880
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            850
+          ],
+          [
+            1200,
+            850
+          ],
+          [
+            1200,
+            910
+          ],
+          [
+            150,
+            910
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          850,
+          1200,
+          910
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 8,
+        "baseline": [
+          [
+            150,
+            980
+          ],
+          [
+            1200,
+            980
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            950
+          ],
+          [
+            1200,
+            950
+          ],
+          [
+            1200,
+            1010
+          ],
+          [
+            150,
+            1010
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          950,
+          1200,
+          1010
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 9,
+        "baseline": [
+          [
+            150,
+            1080
+          ],
+          [
+            1200,
+            1080
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1050
+          ],
+          [
+            1200,
+            1050
+          ],
+          [
+            1200,
+            1110
+          ],
+          [
+            150,
+            1110
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1050,
+          1200,
+          1110
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 10,
+        "baseline": [
+          [
+            150,
+            1180
+          ],
+          [
+            1200,
+            1180
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1150
+          ],
+          [
+            1200,
+            1150
+          ],
+          [
+            1200,
+            1210
+          ],
+          [
+            150,
+            1210
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1150,
+          1200,
+          1210
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 11,
+        "baseline": [
+          [
+            150,
+            1280
+          ],
+          [
+            1200,
+            1280
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1250
+          ],
+          [
+            1200,
+            1250
+          ],
+          [
+            1200,
+            1310
+          ],
+          [
+            150,
+            1310
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1250,
+          1200,
+          1310
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 12,
+        "baseline": [
+          [
+            150,
+            1380
+          ],
+          [
+            1200,
+            1380
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1350
+          ],
+          [
+            1200,
+            1350
+          ],
+          [
+            1200,
+            1410
+          ],
+          [
+            150,
+            1410
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1350,
+          1200,
+          1410
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 13,
+        "baseline": [
+          [
+            150,
+            1480
+          ],
+          [
+            1200,
+            1480
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1450
+          ],
+          [
+            1200,
+            1450
+          ],
+          [
+            1200,
+            1510
+          ],
+          [
+            150,
+            1510
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1450,
+          1200,
+          1510
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      },
+      {
+        "line_id": 14,
+        "baseline": [
+          [
+            150,
+            1580
+          ],
+          [
+            1200,
+            1580
+          ]
+        ],
+        "boundary_polygon": [
+          [
+            150,
+            1550
+          ],
+          [
+            1200,
+            1550
+          ],
+          [
+            1200,
+            1610
+          ],
+          [
+            150,
+            1610
+          ]
+        ],
+        "bbox_corrected": [
+          150,
+          1550,
+          1200,
+          1610
+        ],
+        "gt_line_idx": null,
+        "_deleted": false
+      }
+    ]
+  }
+]
